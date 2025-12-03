@@ -1,0 +1,6 @@
+pandas
+yfinance
+mplfinance
+opencv-python
+numpy
+matplotlib
